@@ -1,0 +1,33 @@
+### Obtener todos los usuarios
+GET http://localhost:3000/usuario
+Content-Type: application/json
+
+### Obtener un usuario por ID
+GET http://localhost:3000/usuario/1
+Content-Type: application/json
+
+### Crear un nuevo usuario
+POST http://localhost:3000/usuario
+Content-Type: application/json
+
+{
+  "nombre": "Ana",
+  "apellido": "Martínez",
+  "email": "ana.martinez@example.com",
+  "password": "clave123"
+}
+
+### Actualizar un usuario
+PUT http://localhost:3000/usuario/2
+Content-Type: application/json
+
+{
+  "nombre": "María Actualizada",
+  "apellido": "Gómez",
+  "email": "maria.gomez@example.com",
+  "password": "nuevaClave456"
+}
+
+### Eliminar un usuario
+DELETE http://localhost:3000/usuario/3
+Content-Type: application/json
